@@ -18,7 +18,7 @@ window.AICS.MATCHES = [
   { date:'2026-11-07', time:'18:00', opp:'Pol. G. Masi Casalecchio di Reno',       home:false, gym:'casalecchio', result:{us:69,them:58} },
   { date:'2026-11-10', time:'21:00', opp:'Lusa Basket Massa',                      home:true,  gym:'casa', result:{us:64,them:66} },
   { date:'2026-11-13', time:'21:30', opp:'Pall. Castel S. Pietro T. 2010',         home:false, gym:'castelsanpietro', result:{us:81,them:63} },
-  { date:'2026-11-20', time:'21:00', opp:"Basket Voltone M.le Monte S. Pietro",    home:true,  gym:'casa' },
+  { date:'2026-11-20', time:'21:00', opp:"Basket Voltone M.le Monte S. Pietro",    home:true,  gym:'casa', result:{us:86,them:64} },
   { date:'2026-11-28', time:'20:45', opp:'Raggisolaris Academy Faenza',            home:false, gym:'faenza' },
   { date:'2026-12-04', time:'21:00', opp:'Cesena Basket 2005',                     home:true,  gym:'casa' },
   { date:'2026-12-11', time:'21:00', opp:'Pallacanestro Budrio',                   home:true,  gym:'casa' },
@@ -43,6 +43,25 @@ window.AICS.MATCHES = [
 ];
 
 window.AICS.MATCH_EXTRA = {
+  '2026-11-20': {
+    quarters: [[19,16],[22,18],[24,18],[21,12]],
+    ref: { players: [
+      {n:'21',name:'Mistral',min:'19:02',pts:23,p2:6,p3:1,ft:8,fta:11,pf:2,pm:5},
+      {n:'17',name:'Simone Ravaioli',min:'21:57',pts:14,p2:2,p3:2,ft:4,fta:4,pf:3,pm:14},
+      {n:'6',name:'Naldini',min:'17:39',pts:10,p2:3,p3:1,ft:1,fta:4,pf:3,pm:9},
+      {n:'30',name:'Bellesia',min:'23:15',pts:10,p2:5,p3:0,ft:0,fta:0,pf:2,pm:25},
+      {n:'11',name:'Zammarchi',min:'18:14',pts:7,p2:3,p3:0,ft:1,fta:4,pf:0,pm:7},
+      {n:'10',name:'Matteo Ravaioli',min:'07:07',pts:6,p2:0,p3:1,ft:3,fta:4,pf:4,pm:-1},
+      {n:'23',name:'Pinza',min:'11:00',pts:6,p2:0,p3:1,ft:3,fta:3,pf:3,pm:-7},
+      {n:'27',name:'Gassama',min:'22:10',pts:4,p2:2,p3:0,ft:0,fta:4,pf:3,pm:18},
+      {n:'8',name:'Gorini',min:'18:58',pts:2,p2:1,p3:0,ft:0,fta:0,pf:3,pm:21},
+      {n:'22',name:'Malaguti',min:'08:50',pts:2,p2:1,p3:0,ft:0,fta:0,pf:2,pm:1},
+      {n:'91',name:'Lombini',min:'22:58',pts:2,p2:1,p3:0,ft:0,fta:0,pf:1,pm:14},
+      {n:'5',name:'Agatensi',min:'08:50',pts:0,p2:0,p3:0,ft:0,fta:0,pf:0,pm:4}
+    ], opp:'Voltone 64 punti: 16 tiri liberi, 18 canestri da 2, 4 triple, 25 falli.',
+    note:'Dal tabellino FIP stats: punti, canestri segnati (2P, 3P, tiri liberi su tentati), minuti, falli fatti e +/-. Tiri tentati, rimbalzi e altre statistiche non sono disponibili.' },
+    comment: "Vittoria in casa contro Voltone, 86-64. Parziali sempre a nostro favore (19-16, 22-18, 24-18, 21-12). Mistral top scorer con 23 punti, poi Simone Ravaioli con 14 (4/4 ai liberi, 2 triple), Naldini e Bellesia con 10. Bellesia ha chiuso con un +25 in 23 minuti e Gorini con +21 in 19 minuti. Ai liberi 20/34."
+  },
   '2026-11-13': {
     quarters: [[30,15],[21,22],[16,12],[14,14]],
     ref: { players: [
