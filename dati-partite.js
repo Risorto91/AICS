@@ -43,6 +43,23 @@ window.AICS.MATCHES = [
 ];
 
 window.AICS.MATCH_EXTRA = {
+  '2026-11-28': {
+    quarters: [[15,12],[30,16],[9,9],[14,15]],
+    ref: { players: [
+      {n:'6',name:'Naldini',min:'27:26',pts:12,p2:5,p3:0,ft:2,fta:2,pf:2,pm:9},
+      {n:'21',name:'Mistral',min:'29:45',pts:11,p2:2,p3:1,ft:4,fta:4,pf:2,pm:9},
+      {n:'10',name:'Matteo Ravaioli',min:'22:27',pts:10,p2:1,p3:2,ft:2,fta:2,pf:0,pm:11},
+      {n:'91',name:'Lombini',min:'13:52',pts:9,p2:3,p3:1,ft:0,fta:0,pf:1,pm:13},
+      {n:'23',name:'Pinza',min:'25:29',pts:7,p2:3,p3:0,ft:1,fta:1,pf:0,pm:17},
+      {n:'27',name:'Gassama',min:'17:21',pts:7,p2:3,p3:0,ft:1,fta:2,pf:5,pm:9},
+      {n:'30',name:'Bellesia',min:'21:28',pts:5,p2:2,p3:0,ft:1,fta:1,pf:0,pm:6},
+      {n:'8',name:'Gorini',min:'17:21',pts:4,p2:2,p3:0,ft:0,fta:0,pf:0,pm:3},
+      {n:'11',name:'Zammarchi',min:'22:39',pts:3,p2:1,p3:0,ft:1,fta:2,pf:3,pm:7},
+      {n:'5',name:'Agatensi',min:'01:06',pts:0,p2:0,p3:0,ft:0,fta:0,pf:0,pm:-2},
+      {n:'22',name:'Malaguti',min:'01:06',pts:0,p2:0,p3:0,ft:0,fta:0,pf:0,pm:-2}
+    ], note:'Dal tabellino FIP stats: punti, canestri segnati (2P, 3P, tiri liberi su tentati), minuti, falli fatti e +/-. Tiri tentati, rimbalzi e altre statistiche non sono disponibili.' },
+    comment: "Vittoria in trasferta a Faenza, 68-52. Primo quarto in equilibrio (15-12), poi il secondo da 30-16 ha deciso la partita, con un vantaggio massimo di 19 punti e 6 cambi di vantaggio nel corso della gara. Naldini top scorer con 12 punti, poi Mistral con 11, Matteo Ravaioli con 10 e Lombini con 9 in meno di 14 minuti. Pinza ha chiuso con un +17 e ai liberi siamo stati 12/14."
+  },
   '2026-11-20': {
     quarters: [[19,16],[22,18],[24,18],[21,12]],
     ref: { players: [
