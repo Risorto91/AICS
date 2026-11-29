@@ -19,7 +19,7 @@ window.AICS.MATCHES = [
   { date:'2026-11-10', time:'21:00', opp:'Lusa Basket Massa',                      home:true,  gym:'casa', result:{us:64,them:66} },
   { date:'2026-11-13', time:'21:30', opp:'Pall. Castel S. Pietro T. 2010',         home:false, gym:'castelsanpietro', result:{us:81,them:63} },
   { date:'2026-11-20', time:'21:00', opp:"Basket Voltone M.le Monte S. Pietro",    home:true,  gym:'casa', result:{us:86,them:64} },
-  { date:'2026-11-28', time:'20:45', opp:'Raggisolaris Academy Faenza',            home:false, gym:'faenza' },
+  { date:'2026-11-28', time:'20:45', opp:'Raggisolaris Academy Faenza',            home:false, gym:'faenza', result:{us:68,them:52} },
   { date:'2026-12-04', time:'21:00', opp:'Cesena Basket 2005',                     home:true,  gym:'casa' },
   { date:'2026-12-11', time:'21:00', opp:'Pallacanestro Budrio',                   home:true,  gym:'casa' },
   { date:'2026-12-18', time:'21:00', opp:'Wellness Project Cesenatico',            home:true,  gym:'casa' },
