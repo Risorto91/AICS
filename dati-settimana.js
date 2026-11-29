@@ -57,7 +57,12 @@ window.AICS.WEEK_SCHEDULE = [
   { date:'2026-11-23', start:'20:00', end:'22:00', place:'Palestra Romiti' },
   { date:'2026-11-24', start:'20:30', end:'22:30', place:'Palestra Romiti' },
   { date:'2026-11-27', start:'20:00', end:'22:00', place:'Palestra Romiti' },
-  { date:'2026-11-28', start:'20:45', end:'',      place:'Palestra Campus', extra:'AICS vs Raggisolaris Academy Faenza', match:true }
+  { date:'2026-11-28', start:'20:45', end:'',      place:'Palestra Campus', extra:'AICS vs Raggisolaris Academy Faenza', match:true },
+
+  /* Settimana 30 novembre-6 dicembre */
+  { date:'2026-11-30', start:'20:00', end:'22:00', place:'Palestra Romiti' },
+  { date:'2026-12-02', start:'20:00', end:'22:00', place:'Palestra Romiti' },
+  { date:'2026-12-04', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Cesena Basket 2005', match:true }
 ];
 
 /* =====================================================================
@@ -71,9 +76,9 @@ window.AICS.PASTE = {
   '2026-10-20': 'Pinza',
   '2026-10-29': 'Lazzarini',
   '2026-11-03': 'M. Ravaioli',
-  '2026-11-17': 'Pinza',
-  '2026-11-24': 'Grilli',
-  '2026-12-01': 'Bellesia',
+  '2026-11-17': 'Grilli',
+  '2026-11-24': 'Bellesia',
+  '2026-12-01': 'Pinza',
   '2026-12-08': 'S. Ravaioli',
   '2026-12-15': 'M. Ravaioli',
   '2026-12-22': 'Mistral',
