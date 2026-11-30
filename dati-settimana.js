@@ -62,7 +62,12 @@ window.AICS.WEEK_SCHEDULE = [
   /* Settimana 30 novembre-6 dicembre */
   { date:'2026-11-30', start:'20:00', end:'22:00', place:'Palestra Romiti' },
   { date:'2026-12-02', start:'20:00', end:'22:00', place:'Palestra Romiti' },
-  { date:'2026-12-04', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Cesena Basket 2005', match:true }
+  { date:'2026-12-04', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Cesena Basket 2005', match:true },
+
+  /* Settimana 7-13 dicembre */
+  { date:'2026-12-07', start:'20:00', end:'22:00', place:'Palestra Romiti' },
+  { date:'2026-12-09', start:'20:00', end:'22:00', place:'Palestra Romiti' },
+  { date:'2026-12-11', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Pallacanestro Budrio', match:true }
 ];
 
 /* =====================================================================
