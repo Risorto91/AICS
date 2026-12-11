@@ -67,7 +67,12 @@ window.AICS.WEEK_SCHEDULE = [
   /* Settimana 7-13 dicembre */
   { date:'2026-12-07', start:'20:00', end:'22:00', place:'Palestra Romiti' },
   { date:'2026-12-09', start:'20:00', end:'22:00', place:'Palestra Romiti' },
-  { date:'2026-12-11', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Pallacanestro Budrio', match:true }
+  { date:'2026-12-11', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Pallacanestro Budrio', match:true },
+
+  /* Settimana 14-20 dicembre */
+  { date:'2026-12-15', start:'20:30', end:'22:30', place:'Palestra Romiti' },
+  { date:'2026-12-16', start:'20:00', end:'22:00', place:'Palestra Romiti' },
+  { date:'2026-12-18', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Wellness Project Cesenatico', match:true }
 ];
 
 /* =====================================================================
@@ -132,3 +137,12 @@ window.AICS.RITROVO = {
     'casalecchio': 80, 'baricella': 80, 'montesanpietro': 90
   }
 };
+
+
+/* =====================================================================
+   AVVISI IN HOME  (schede informative mostrate sopra "Questa settimana")
+   Formato: { titolo:'...', righe:['...','...'], fino:'AAAA-MM-GG' }  (fino = ultimo giorno in cui compare)
+   ===================================================================== */
+window.AICS.AVVISI = [
+  /* nessun avviso al momento */
+];
