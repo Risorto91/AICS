@@ -72,7 +72,16 @@ window.AICS.WEEK_SCHEDULE = [
   /* Settimana 14-20 dicembre */
   { date:'2026-12-15', start:'20:30', end:'22:30', place:'Palestra Romiti' },
   { date:'2026-12-16', start:'20:00', end:'22:00', place:'Palestra Romiti' },
-  { date:'2026-12-18', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Wellness Project Cesenatico', match:true }
+  { date:'2026-12-18', start:'21:00', end:'',      place:'Palestra Villa Romiti', extra:'AICS vs Wellness Project Cesenatico', match:true },
+
+  /* Dal 21 dicembre al 10 gennaio */
+  { date:'2026-12-22', start:'20:30', end:'22:30', place:'Palestra Romiti' },
+  { date:'2026-12-23', start:'21:00', end:'23:00', place:'Palestra Monti' },
+  { date:'2026-12-28', start:'19:30', end:'21:00', place:'Palestra Orceoli' },
+  { date:'2026-12-29', start:'21:00', end:'22:30', place:'Palestra Viroli' },
+  { date:'2027-01-04', start:'21:00', end:'23:00', place:'Palestra Viroli' },
+  { date:'2027-01-08', start:'20:00', end:'22:00', place:'Palestra Romiti' },
+  { date:'2027-01-09', start:'18:30', end:'',      place:'Palestra Polivalente', extra:'AICS vs Gaetano Scirea BK Bertinoro', match:true }
 ];
 
 /* =====================================================================
